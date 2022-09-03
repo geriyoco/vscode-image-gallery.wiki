@@ -1,0 +1,2 @@
+- Gallery: Webview for multiple images, organized by folders. This is an implementation of the [`vscode.WebviewPanel`](https://code.visualstudio.com/api/extension-guides/webview).
+- Viewer: Webview for a single image. This is an implementation of [`vscode.CustomReadonlyEditorProvider`](https://code.visualstudio.com/api/extension-guides/custom-editors#readonly-custom-editors).
